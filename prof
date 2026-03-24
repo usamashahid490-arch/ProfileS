@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0d0d0d;
+      color: white;
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    header h1 {
+      font-size: 40px;
+    }
+
+    header span {
+      color: #00ff99;
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .about img {
+      width: 200px;
+      border-radius: 10px;
+    }
+
+    .skills .bar {
+      background: #333;
+      width: 80%;
+      margin: 10px auto;
+      height: 10px;
+      border-radius: 5px;
+    }
+
+    .skills .fill {
+      height: 100%;
+      background: #00ff99;
+      border-radius: 5px;
+    }
+
+    .services {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .service-box {
+      width: 200px;
+      margin: 10px;
+      padding: 20px;
+      background: #1a1a1a;
+      border-radius: 10px;
+    }
+
+    .portfolio img {
+      width: 250px;
+      margin: 10px;
+      border-radius: 10px;
+    }
+
+    input, textarea {
+      width: 80%;
+      padding: 10px;
+      margin: 10px;
+      border-radius: 5px;
+      border: none;
+    }
+
+    button {
+      padding: 10px 20px;
+      background: #00ff99;
+      border: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Hi I'm <span>Usama Shahid</span></h1>
+  <p>Expert in Digital Marketing</p>
+</header>
+
+<section class="about">
+  <h2>About Me</h2>
+  <img src="https://via.placeholder.com/200" alt="">
+  <p>I’m Usama Shahid, a results-driven digital marketing professional with over 5 years of experience helping businesses scale their online presence.
+
+I have successfully worked with clients across Pakistan and the UK, delivering high-performing campaigns in competitive markets. My expertise lies in combining creativity with data to achieve measurable growth.
+
+I specialize in building strong digital strategies that increase visibility, generate leads, and maximize ROI across multiple platforms.</p>
+</section>
+
+<section class="skills">
+  <h2>Skills</h2>
+
+  <p>HTML</p>
+  <div class="bar"><div class="Social Media Marketing" style="width:90%"></div></div>
+
+  <p>CSS</p>
+  <div class="bar"><div class="Search Engine Optimization(SEO)" style="width:80%"></div></div>
+
+  <p>JavaScript</p>
+  <div class="bar"><div class="Advertisement" style="width:70%"></div></div>
+</section>
+
+<section class="services">
+  <h2>Services</h2>
+
+  <div class="service-box">Advertisements</div>
+  <div class="service-box">Managing Social Media Accounts</div>
+  <div class="service-box">SEO</div>
+  <div class="service-box">Google Tools</div>
+
+</section>
+
+<section class="portfolio">
+  <h2>My Work</h2>
+  <img src="https://via.placeholder.com/250">
+  <img src="https://via.placeholder.com/250">
+  <img src="https://via.placeholder.com/250">
+</section>
+
+<section class="contact">
+  <h2>Contact Me</h2>
+
+  <input type="text" placeholder="Usama Shahid"><br>
+  <input type="email" placeholder="usama.shahid490@gmail.com"><br>
+  <textarea placeholder="Message"></textarea><br>
+  <button>Send</button>
+</section>
+
+</body>
+</html>
